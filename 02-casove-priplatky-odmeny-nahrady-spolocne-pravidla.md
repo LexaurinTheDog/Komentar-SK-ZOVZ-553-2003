@@ -16,7 +16,7 @@ Ustanovenie § 15 upravuje príplatok za praktickú prípravu (§ 4 ods. 1 písm
 
 Okruh oprávnených je vymedzený funkčne: pedagogický zamestnanec musí pripravovať odborníkov pre predškolské zariadenia, základné, stredné, špeciálne a základné umelecké školy, školské a špeciálne výchovné zariadenia zaradené do siete, alebo učiteľov odborných predmetov pre stredné zdravotnícke školy. Rozhodujúci je teda skutočný výkon praktickej prípravy, nie len formálne postavenie školy ako cvičnej.
 
-Na rozdiel od väčšiny príplatkov nemá tento príplatok mesačný charakter, ale patrí za každú hodinu takejto činnosti. Výška je určená len hornou hranicou — až do 50 % hodinovej sadzby funkčného platu; konkrétnu sadzbu určí zamestnávateľ. Hodinová sadzba funkčného platu sa vypočíta podľa § 27 ods. 4. Keďže príplatok nie je určený mesačnou sumou, nepatrí do funkčného platu (§ 4 ods. 4 písm. m) nezahŕňa).
+Na rozdiel od väčšiny príplatkov nemá tento príplatok mesačný charakter, ale patrí za každú hodinu takejto činnosti. Výška je určená len hornou hranicou — až do 50 % hodinovej sadzby funkčného platu; konkrétnu sadzbu určí zamestnávateľ. Hodinová sadzba funkčného platu sa vypočíta podľa § 27 ods. 4. Keďže príplatok nie je určený mesačnou sumou, nepatrí do funkčného platu (§ 4 ods. 4 zahŕňa len príplatky podľa § 4 ods. 1 písm. c) až j), l), u), v), x) až z), nie príplatok podľa písm. m)).
 
 V praxi je vhodné, aby zamestnávateľ viedol evidenciu hodín praktickej prípravy (náčuvy, vedenie súvislej praxe študentov, rozbory vyučovacích hodín), ktorá je podkladom pre výpočet príplatku.
 
