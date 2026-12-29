@@ -40,7 +40,7 @@ Prierezovou zásadou zákona je objektivizácia platu: zamestnávateľ nemá vo�
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je presne podľa zdroja vrátane poznámok pod čiarou. Prílohy č. 3, 3a a 5 sú na Slov-Lexe zverejnené len ako samostatné súbory na prevzatie a ich tabuľky preto nie sú v komentári reprodukované; komentár vysvetľuje ich funkciu a väzbu na paragrafy. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; citované je presne podľa zdroja vrátane poznámok pod čiarou. Prílohy č. 3, 3a a 5 sú na Slov-Lexe zverejnené len ako samostatné súbory na prevzatie a ich tabuľky preto nie sú v komentári reprodukované; komentár vysvetľuje ich funkciu a väzbu na paragrafy. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa uvádzajú len v rozsahu, v akom na ne odkazuje samotný zákon. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne.
 
 ## Licencia
 
