@@ -326,7 +326,7 @@ Príklad: Absolventka magisterského štúdia, ktorá na obecnom úrade vykonáv
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [5Cdo/104/2019](https://www.nsud.sk/data/att/009/504778.fd0007.pdf) — 25. 2. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-104-2019.md)
+- *NS SR* [5Cdo/104/2019](https://www.nsud.sk/data/att/009/504778.fd0007.pdf) — 25. 2. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-104-2019.md)
   > „Pri rozhodovaní súdu o platových (mzdových) nárokoch je vždy potrebné vychádzať zo skutočne vykonávanej práce, za odmenu, na ktorú má zamestnanec právo, ktoré mu vyplýva z čl. 36 Ústavy SR.“
   >
   > „Dovolací súd dopĺňa, že pokiaľ teda ustanovenie § 5 ods. 1 zákona č. 553/2003 Z. z. predpokladá, že zamestnanec bude do platovej triedy zaradený podľa najnáročnejšej činnosti a najnáročnejšou činnosťou je podávanie liekov klientom injekčne, pričom táto činnosť bola podľa katalógu zaradená do vyššej platovej triedy ako niektoré iné pracovné úlohy, ktorá bola žalobkyňa povinná vykonávať, mala byť táto, ak sa preukáže, že vykonávala takúto činnosť, zaradená do vyššej platovej triedy.“

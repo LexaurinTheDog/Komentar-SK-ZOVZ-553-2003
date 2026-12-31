@@ -14,7 +14,7 @@ Vyťažené boli 3 judikatúrne tézy z 3 miestnych rozhodnutí.
 
 ### [§ 5 — Platové triedy a zaraďovanie zamestnancov do platových tried](01-rozsah-upravy-zaradenie-tarifny-plat-priplatky.md)
 
-- *NS SR* [5Cdo/104/2019](judikatura/NS-SR-5Cdo-104-2019.md) ([plný text](https://www.nsud.sk/data/att/009/504778.fd0007.pdf)) — 25. 2. 2021, rozsudok, citovaná pasáž
+- *NS SR* [5Cdo/104/2019](judikatura/NS-SR-5Cdo-104-2019.md) ([plný text](https://www.nsud.sk/data/att/009/504778.fd0007.pdf)) — 25. 2. 2021, uznesenie, citovaná pasáž
   > „Pri rozhodovaní súdu o platových (mzdových) nárokoch je vždy potrebné vychádzať zo skutočne vykonávanej práce, za odmenu, na ktorú má zamestnanec právo, ktoré mu vyplýva z čl. 36 Ústavy SR.“
   >
   > „Dovolací súd dopĺňa, že pokiaľ teda ustanovenie § 5 ods. 1 zákona č. 553/2003 Z. z. predpokladá, že zamestnanec bude do platovej triedy zaradený podľa najnáročnejšej činnosti a najnáročnejšou činnosťou je podávanie liekov klientom injekčne, pričom táto činnosť bola podľa katalógu zaradená do vyššej platovej triedy ako niektoré iné pracovné úlohy, ktorá bola žalobkyňa povinná vykonávať, mala byť táto, ak sa preukáže, že vykonávala takúto činnosť, zaradená do vyššej platovej triedy.“
